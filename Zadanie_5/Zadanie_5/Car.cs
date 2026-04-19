@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Zadanie_5
+{
+    internal class Car
+    {
+        public string brand = "Unknown";
+        public string model = "Unknown";
+        public int year = 2000;
+
+        public Car()
+        {
+        }
+
+        public void InfMash()
+        {
+            Console.WriteLine($"Марка: {brand}, модель: {model}, Год выпуска: {year}");
+        }
+    }
+}
